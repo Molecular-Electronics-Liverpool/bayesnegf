@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bayesnegf"
-version = "0.2.0"
+version = "0.2.1"
 description = "Bayesian Hamiltonian inference for single-molecule junctions using NEGF and dynamic nested sampling."
 readme = "README.md"
 license = "MIT"

@@ -9,7 +9,7 @@ Bayesian inference on single-molecule electronics data for quantum transport. Us
 
 ### Current Version
 
-Barebones implementation in v0.2.0 similar to the initial scripts found in our recent work.  
+Barebones implementation in v0.2.1 similar to the initial scripts found in our recent work.  
 Plans to extend this to a more user friendly general framework in the future are underway.
 This codebase currently only supports the SSH tight-binding model.
 
@@ -20,12 +20,21 @@ Version 0.2.0 update: Reimplementation of transmission calculations to improve s
 
 If you use bayesnegf or its code, please cite according to the CITATION.cff file or the format below:
 
-> J. M. F. Morris, and A. Vezzoli (2026). bayesnegf: A Single-Molecule Bayesian Inference Quantum Transport Package, (Version 0.2.0), https://doi.org/10.5281/zenodo.24379288
+> J. M. F. Morris, and A. Vezzoli (2026). bayesnegf: A Single-Molecule Bayesian Inference Quantum Transport Package, (Version 0.2.1), https://doi.org/10.5281/zenodo.24379288
 
 
 ## Installation
 
-Clone the repository and install (requires python >= 3.10):
+Requires python >= 3.10
+
+### Install from PyPI (Recommended)
+To install the core `bayesnegf` library to use in your own scripts, run:
+```bash
+pip install bayesnegf
+```
+
+### Installing from Source (For Development and Example Scripts)
+If you wish to run or modify the scripts in `scripts/` or modify the source code, clone the repository and install:
 
 ```bash
 git clone https://github.com/Molecular-Electronics-Liverpool/bayesnegf.git
