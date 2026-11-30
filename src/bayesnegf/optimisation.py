@@ -51,7 +51,7 @@ def log_likelihood(params, V_exp, I_exp, sigma_exp, N, E_start, E_end):
 
         for i, V in enumerate(V_exp):
             # Theoretical current in nA at 300 K
-            I_theory[i] = IV.current(N, H, gammaL, gammaR, V, E_start, E_end, alpha=alpha, g=1.0, kT=0.0256, E_points=500, starkON=True) / 1e-9
+            I_theory[i] = IV.current(N, H, gammaL, gammaR, V, E_start, E_end, alpha=alpha, g=1.0, kT=0.0256, E_points=None, dE_target=0.01, starkON=True) / 1e-9
 
   
     except Exception:

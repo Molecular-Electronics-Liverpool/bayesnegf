@@ -1,17 +1,21 @@
+import os
+
+os.environ["OMP_NUM_THREADS"] = "1"
+os.environ["OPENBLAS_NUM_THREADS"] = "1"
+os.environ["MKL_NUM_THREADS"] = "1"
+os.environ["BLIS_NUM_THREADS"] = "1"
+os.environ["NUMEXPR_NUM_THREADS"] = "1"
+
 import pandas as pd
 import numpy as np
 from bayesnegf import optimisation as opt
 import time
-import os
 from multiprocessing import Pool
 from multiprocessing import cpu_count
 from scipy.interpolate import interp1d
 import dynesty
 import sys
 
-os.environ["OMP_NUM_THREADS"] = "1"
-os.environ["OPENBLAS_NUM_THREADS"] = "1"
-os.environ["MKL_NUM_THREADS"] = "1"
 
 def downsample_data(V_raw, I_raw, Sigma_raw, target_points=200):
    

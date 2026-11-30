@@ -9,16 +9,18 @@ Bayesian inference on single-molecule electronics data for quantum transport. Us
 
 ### Current Version
 
-Barebones implementation in v0.1.0 similar to the initial scripts found in our recent work.  
+Barebones implementation in v0.2.0 similar to the initial scripts found in our recent work.  
 Plans to extend this to a more user friendly general framework in the future are underway.
 This codebase currently only supports the SSH tight-binding model.
+
+Version 0.2.0 update: Reimplementation of transmission calculations to improve speed and accuracy. Approximately an order of magntude faster than the previous implementation (v0.1.0).
 
 
 ## How to Cite
 
 If you use bayesnegf or its code, please cite according to the CITATION.cff file or the format below:
 
-> J. M. F. Morris, and A. Vezzoli (2026). bayesnegf: A Single-Molecule Bayesian Inference Quantum Transport Package, (Version 0.1.0), https://doi.org/10.5281/zenodo.24379288
+> J. M. F. Morris, and A. Vezzoli (2026). bayesnegf: A Single-Molecule Bayesian Inference Quantum Transport Package, (Version 0.2.0), https://doi.org/10.5281/zenodo.24379288
 
 
 ## Installation

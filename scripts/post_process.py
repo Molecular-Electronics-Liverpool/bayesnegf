@@ -1,6 +1,13 @@
+import os
+
+os.environ["OMP_NUM_THREADS"] = "1"
+os.environ["OPENBLAS_NUM_THREADS"] = "1"
+os.environ["MKL_NUM_THREADS"] = "1"
+os.environ["BLIS_NUM_THREADS"] = "1"
+os.environ["NUMEXPR_NUM_THREADS"] = "1"
+
 import numpy as np
 import pandas as pd
-import os
 from bayesnegf import transmission as tran
 from bayesnegf import iv as IV
 from dynesty.utils import quantile
@@ -9,9 +16,6 @@ from multiprocessing import Pool
 from multiprocessing import cpu_count
 import argparse
 
-os.environ["OMP_NUM_THREADS"] = "1"
-os.environ["OPENBLAS_NUM_THREADS"] = "1"
-os.environ["MKL_NUM_THREADS"] = "1"
 
 def calculate_single_state(args):
     i, N, t1, t2, eps, alpha, gammaL, gammaR, E_start, E_end, E_points, V_array = args
@@ -21,7 +25,7 @@ def calculate_single_state(args):
     
     I_trace = np.zeros_like(V_array)
     for V_idx, V in enumerate(V_array):
-        I_trace[V_idx] = IV.current(N, H, gammaL, gammaR, V, E_start, E_end, alpha=alpha, g=1.0, kT=0.0256, E_points=E_points, starkON=True) / 1e-9
+        I_trace[V_idx] = IV.current(N, H, gammaL, gammaR, V, E_start, E_end, alpha=alpha, g=1.0, kT=0.0256, E_points=None, dE_target=0.005, starkON=True) / 1e-9
         
     # Return i so loop knows where to store results
     return i, TE_trace, I_trace
