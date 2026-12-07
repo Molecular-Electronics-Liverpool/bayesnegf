@@ -1,5 +1,8 @@
 # BayesNEGF
 
+[![PyPI version](https://shields.io)](https://pypi.org)
+[![Python versions](https://shields.io)](https://pypi.org)
+[![License: MIT](https://shields.io)](https://pypi.org)
 [![DOI](https://zenodo.org/badge/1459965894.svg)](https://doi.org/10.5281/zenodo.24379288)
 
 ## About
