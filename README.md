@@ -16,14 +16,18 @@ Barebones implementation in v0.2.1 similar to the initial scripts found in our r
 Plans to extend this to a more user friendly general framework in the future are underway.
 This codebase currently only supports the SSH tight-binding model.
 
-Version 0.2.0 update: Reimplementation of transmission calculations to improve speed and accuracy. Approximately an order of magntude faster than the previous implementation (v0.1.0).
+Version 0.2.0 update: Reimplementation of transmission calculations to improve speed and accuracy. Approximately an order of magnitude faster than the previous implementation (v0.1.0).
 
 
 ## How to Cite
 
-If you use bayesnegf or its code, please cite according to the CITATION.cff file or the format below:
+If you use bayesnegf or its code, please cite both the original methodology paper and the software release:
 
-> J. M. F. Morris, and A. Vezzoli (2026). bayesnegf: A Single-Molecule Bayesian Inference Quantum Transport Package, (Version 0.2.1), https://doi.org/10.5281/zenodo.24379288
+**Methodology & Original Work**
+> J. M. F. Morris, and A. Vezzoli. *Bayesian Hamiltonian Inference of the Oligoyne-Cumulene Transition in Linear Carbon Chains*, ChemRxiv, 2026, https://doi.org/10.26434/chemrxiv.15012744/v1
+
+**Software Package**
+> J. M. F. Morris, and A. Vezzoli (2026). *bayesnegf: A Single-Molecule Bayesian Inference Quantum Transport Package*, (Version 0.2.1), https://doi.org/10.5281/zenodo.24379288
 
 
 ## Installation
